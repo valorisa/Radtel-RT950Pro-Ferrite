@@ -159,5 +159,6 @@ Le flashage d'un firmware tiers reste à vos risques.
 
 ## Documentation complémentaire
 
+- [Guide des usages](docs/GUIDE-USAGES.md)
 - [Glossaire](docs/GLOSSAIRE.md)
 - [Sources et méthode](docs/SOURCES.md)
